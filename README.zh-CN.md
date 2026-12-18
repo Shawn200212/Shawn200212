@@ -10,6 +10,14 @@
 
 </div>
 
+## 当前研究
+
+| 项目 | 研究问题 |
+|---|---|
+| [**Author-Constrained AINPC**](https://github.com/Shawn200212/Author-Constrained-AINPC) | 游戏角色如何在作者设定的规则内即兴行动？ |
+| [**AI World Generator**](https://github.com/Shawn200212/AI-World-Generator) | 一个空间能支持哪些活动？物件的摆放会怎样影响这些活动？ |
+| [**Unreadable**](https://github.com/Shawn200212/Unreadable-Overview) | 当系统解读玩家的行为时，玩家如何查看、纠正或拒绝这种解读？ |
+
 ---
 
 <a id="about--关于我"></a>
@@ -46,18 +54,13 @@
 <a id="repository-collections"></a>
 <a id="仓库分类"></a>
 
-## 仓库分类
+## 公开技能
 
-🔒 表示当前为私有仓库。GitHub 的 **Type** 菜单不能扩展为自定义分类；请使用下方 Topic 快捷链接，
-每个链接都会打开本账户对应分类的实时仓库索引。
-
-| 分类 | 快速索引 | 仓库 |
+| 技能 | Codex | Claude Code |
 |---|---|---|
-| 研究 | [researchs](https://github.com/search?q=user%3AShawn200212+topic%3Aresearchs&type=repositories) | [World-Chronicle](https://github.com/Shawn200212/World-Chronicle) 🔒 · [Author-Constrained-AINPC](https://github.com/Shawn200212/Author-Constrained-AINPC) |
-| 工作营 | [workshops](https://github.com/search?q=user%3AShawn200212+topic%3Aworkshops&type=repositories) | [DigitalFutures-Workshop-Pedestrian-Activity-Prediction](https://github.com/Shawn200212/DigitalFutures-Workshop-Pedestrian-Activity-Prediction) |
-| 学习 | [studys](https://github.com/search?q=user%3AShawn200212+topic%3Astudys&type=repositories) | [gpt-from-scratch](https://github.com/Shawn200212/gpt-from-scratch) · [OpenCV-Face-Recognition-Training](https://github.com/Shawn200212/OpenCV-Face-Recognition-Training) |
-| 个人 | [self](https://github.com/search?q=user%3AShawn200212+topic%3Aself&type=repositories) | [portfolio](https://github.com/Shawn200212/portfolio) 🔒 · [Shawn200212](https://github.com/Shawn200212/Shawn200212) |
-| Codex Skills | [codex-skill](https://github.com/search?q=user%3AShawn200212+topic%3Acodex-skill&type=repositories) | [CodexEssaySkill](https://github.com/Shawn200212/CodexEssaySkill) · [CodexEssaySkill-core](https://github.com/Shawn200212/CodexEssaySkill-core) 🔒 · [AdversarialDefenseSkill](https://github.com/Shawn200212/AdversarialDefenseSkill) · [AdversarialDefenseSkill-core](https://github.com/Shawn200212/AdversarialDefenseSkill-core) 🔒 · [humanizer_codex](https://github.com/Shawn200212/humanizer_codex) · [humanizer_codex-core](https://github.com/Shawn200212/humanizer_codex-core) 🔒 |
+| Humanizer 正式写作 | [查看介绍](https://github.com/Shawn200212/humanizer_formal_codex) | [查看介绍](https://github.com/Shawn200212/humanizer_formal_claude) |
+| Humanizer 日常写作 | [查看介绍](https://github.com/Shawn200212/humanizer_informal_codex) | [查看介绍](https://github.com/Shawn200212/humanizer_informal_claude-public) |
+| Write Skill 技能编写 | [查看介绍](https://github.com/Shawn200212/write-skill_codex) | [查看介绍](https://github.com/Shawn200212/write-skill_claude) |
 
 <a id="experience--经历"></a>
 <a id="experience"></a>

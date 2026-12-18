@@ -10,6 +10,14 @@
 
 </div>
 
+## Current research
+
+| Project | Research question |
+|---|---|
+| [**Author-Constrained AINPC**](https://github.com/Shawn200212/Author-Constrained-AINPC) | How can game characters improvise within the rules an author sets? |
+| [**AI World Generator**](https://github.com/Shawn200212/AI-World-Generator) | How does the layout of objects in a space affect what players can do there? |
+| [**Unreadable**](https://github.com/Shawn200212/Unreadable-Overview) | How can players inspect, correct or reject the way a game interprets their actions? |
+
 ---
 
 <a id="about--关于我"></a>
@@ -48,18 +56,13 @@ More work is available at [ruixiaozhang.com](https://ruixiaozhang.com/index_EN.h
 <a id="repository-collections"></a>
 <a id="仓库分类"></a>
 
-## Repository collections
+## Public skills
 
-Private repositories are marked 🔒. GitHub's **Type** menu cannot be extended with custom
-categories. Use these Topic links instead; each opens a live, account-scoped repository index.
-
-| Collection | Quick index | Repositories |
+| Skill | Codex | Claude Code |
 |---|---|---|
-| Research | [researchs](https://github.com/search?q=user%3AShawn200212+topic%3Aresearchs&type=repositories) | [World-Chronicle](https://github.com/Shawn200212/World-Chronicle) 🔒 · [Author-Constrained-AINPC](https://github.com/Shawn200212/Author-Constrained-AINPC) |
-| Workshops | [workshops](https://github.com/search?q=user%3AShawn200212+topic%3Aworkshops&type=repositories) | [DigitalFutures-Workshop-Pedestrian-Activity-Prediction](https://github.com/Shawn200212/DigitalFutures-Workshop-Pedestrian-Activity-Prediction) |
-| Studies | [studys](https://github.com/search?q=user%3AShawn200212+topic%3Astudys&type=repositories) | [gpt-from-scratch](https://github.com/Shawn200212/gpt-from-scratch) · [OpenCV-Face-Recognition-Training](https://github.com/Shawn200212/OpenCV-Face-Recognition-Training) |
-| Self | [self](https://github.com/search?q=user%3AShawn200212+topic%3Aself&type=repositories) | [portfolio](https://github.com/Shawn200212/portfolio) 🔒 · [Shawn200212](https://github.com/Shawn200212/Shawn200212) |
-| Codex Skills | [codex-skill](https://github.com/search?q=user%3AShawn200212+topic%3Acodex-skill&type=repositories) | [CodexEssaySkill](https://github.com/Shawn200212/CodexEssaySkill) · [CodexEssaySkill-core](https://github.com/Shawn200212/CodexEssaySkill-core) 🔒 · [AdversarialDefenseSkill](https://github.com/Shawn200212/AdversarialDefenseSkill) · [AdversarialDefenseSkill-core](https://github.com/Shawn200212/AdversarialDefenseSkill-core) 🔒 · [humanizer_codex](https://github.com/Shawn200212/humanizer_codex) · [humanizer_codex-core](https://github.com/Shawn200212/humanizer_codex-core) 🔒 |
+| Formal Humanizer | [Overview](https://github.com/Shawn200212/humanizer_formal_codex) | [Overview](https://github.com/Shawn200212/humanizer_formal_claude) |
+| Informal Humanizer | [Overview](https://github.com/Shawn200212/humanizer_informal_codex) | [Overview](https://github.com/Shawn200212/humanizer_informal_claude-public) |
+| Write Skill | [Overview](https://github.com/Shawn200212/write-skill_codex) | [Overview](https://github.com/Shawn200212/write-skill_claude) |
 
 <a id="experience--经历"></a>
 <a id="experience"></a>
