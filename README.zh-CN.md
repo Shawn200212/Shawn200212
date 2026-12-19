@@ -15,7 +15,7 @@
 | 项目 | 研究问题 |
 |---|---|
 | [**Author-Constrained AINPC**](https://github.com/Shawn200212/Author-Constrained-AINPC) | 游戏角色如何在作者设定的规则内即兴行动？ |
-| [**AI World Generator**](https://github.com/Shawn200212/AI-World-Generator) | 一个空间能支持哪些活动？物件的摆放会怎样影响这些活动？ |
+| **空间生成研究** | 一个空间能支持哪些活动？物件的摆放会怎样影响这些活动？ |
 | [**Unreadable**](https://github.com/Shawn200212/Unreadable-Overview) | 当系统解读玩家的行为时，玩家如何查看、纠正或拒绝这种解读？ |
 
 ---
