@@ -15,7 +15,7 @@
 | Project | Research question |
 |---|---|
 | [**Author-Constrained AINPC**](https://github.com/Shawn200212/Author-Constrained-AINPC) | How can game characters improvise within the rules an author sets? |
-| **Spatial generation** | How does the layout of objects in a space affect what players can do there? |
+| [**AI World Generator**](https://github.com/Shawn200212/AI-World-Generator) | How does the layout of objects in a space affect what players can do there? |
 | [**Unreadable**](https://github.com/Shawn200212/Unreadable-Overview) | How can players inspect, correct or reject the way a game interprets their actions? |
 
 ---
